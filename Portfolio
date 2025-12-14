@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dylan Jordan | Art Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Dylan Jordan</h1>
+  <p>Exploring identity, pressure, and growth through surreal form</p>
+</header>
+
+<nav>
+  <a href="#gallery">Gallery</a>
+  <a href="#cart">Cart (<span id="cart-count">0</span>)</a>
+</nav>
+
+<section id="gallery">
+  <h2>Artwork</h2>
+
+  <div class="art-grid">
+
+    <!-- CORE LIFE -->
+    <div class="art-card">
+      <img src="images/core-life.png" alt="Core Life artwork">
+      <h3>Core Life</h3>
+      <p class="price">$25</p>
+      <p class="description">
+        A reflection on consumption, community, and the cost of survival.
+      </p>
+      <button onclick="addToCart('Core Life', 25)">Add to Cart</button>
+    </div>
+
+    <!-- PURIFYING SOL -->
+    <div class="art-card">
+      <img src="images/purifying-sol.jpg" alt="Purifying Sol artwork">
+      <h3>Purifying Sol</h3>
+      <p class="price">$30</p>
+      <p class="description">
+        A visual meditation on isolation, inner fire, and emotional rebirth.
+      </p>
+
+      <button onclick="addToCart('Purifying Sol', 30)">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="cart">
+  <h2>Your Cart</h2>
+  <ul id="cart-items"></ul>
+  <p id="total"></p>
+  <button onclick="checkout()">Checkout</button>
+</section>
+
+<footer>
+  <p>© 2025 Dylan Jordan</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
